@@ -1,0 +1,40 @@
+{
+  "overview": "Dharmendra Kumar is a Senior Full Stack Developer and Technical Lead in New Delhi with 12+ years in web development. He leads a team of eight at SingleInterface, building Node.js microservices and integrating large language models into enterprise applications.",
+  "career": [
+    "SingleInterface | Technical Lead, Full Stack & Microservices | Jan 2024 – Present | I lead eight engineers and testers across frontend, backend and QA. I review designs and code, mentor teammates and coordinate production releases. I also integrate language models into enterprise workflows and manage Jenkins pipelines for AWS deployments.",
+    "SingleInterface | Senior UI Developer | Jul 2019 – Dec 2023 | I built reusable JavaScript components, planned integrations with product and backend teams, and diagnosed performance bottlenecks in production.",
+    "Tangence | Senior UI Developer | Sep 2017 – Jul 2019 | I built custom JavaScript applications and WordPress themes, extended PHP backends and reviewed third-party libraries for performance and security.",
+    "WebMazix | HTML Developer · Noida | Sep 2016 – Aug 2017 | I converted mockups into responsive interfaces, integrated third-party APIs and tested WordPress, HubSpot and PHP sites across browsers.",
+    "Olive e-Business Pvt. Ltd. | Web Developer · New Delhi | Nov 2014 – Aug 2016 | I built interfaces for WordPress, HubSpot and custom editing tools, and maintained the PHP code behind them.",
+    "Tangence | HTML Developer · Noida | Apr 2013 – Oct 2015 | I translated designs into semantic HTML and reusable CSS and refined interactions as business workflows changed.",
+    "New India Solutions | HTML Developer · New Delhi | Dec 2012 – Apr 2013 | I developed frontend features and customized layouts for WordPress and HubSpot portals."
+  ],
+  "details": [
+    "His Experience section lists every role since 2012. For his full résumé, email him at dy0572@gmail.com.",
+    "He builds the AI visibility dashboard, which shows how brands appear in answers from ChatGPT, Gemini, Claude and Perplexity: a visibility score, AI mentions and citations, trends over time, and a prompt library where teams add, import and run the questions they track.",
+    "Image Protection reviews photos on brands’ Google Business Profile listings. He is moving it from a monolith into a standalone Node.js service, and built scheduled scans in which an AI model classifies photos so flagged ones can be reported for removal.",
+    "He is working on the design that moves Image Protection onto Amazon EventBridge and SQS. It covers how events flow between services, how tables migrate and what each team needs to provide, so the work can be planned before code changes.",
+    "He built the credit flow that charges brands for AI features through a shared credit service. Credits are held before a job starts, charged when it finishes and released if it fails, and idempotency keys prevent double charges.",
+    "He is based in New Delhi, India. For questions about relocation or remote work, email him at dy0572@gmail.com.",
+    "He built a React flow that updates descriptions, business hours, logos, cover photos and media across many store locations at once. One configurable flow serves three pages of the product, and CSV or Excel uploads are checked against store IDs before changes go for approval or publishing.",
+    "He automated browser tests for the bulk update flows with Playwright. The tests live outside the app repository and stop before any live publish, and a reusable agent skill runs them and separates broken tests from real bugs.",
+    "He coordinates his team’s production releases and manages the Jenkins pipelines that deploy to AWS. New features stay behind brand-level flags until they are ready for every customer.",
+    "He designs workflows that keep large volumes of data consistent across services, with Node.js APIs that apply business rules and plan for processing failures. He also helps split profile protection features into smaller services.",
+    "AI agents are part of his everyday engineering. He gives them well-scoped tasks, packages repetitive work as reusable agent skills, and uses vibe coding for quick prototypes, while anything headed for production still goes through tests and code review.",
+    "RAG is part of his AI toolkit: search indexed documents using embeddings, pass the relevant passages to the language model, and check the answer against the source text.",
+    "He integrates large language models into enterprise workflows, from the Node.js services that call the model to the React screens where people use the results. His AI work also includes RAG, AI photo classification and the AI visibility dashboard.",
+    "He is leading the move of Image Protection from a monolith to a standalone Node.js service: deciding which data each service owns, how other teams call its APIs and how records stay in sync during the transition.",
+    "On the frontend he works with React.js, Next.js, JavaScript, Redux Toolkit and RTK Query, plus HTML, CSS and SEO. Recent examples are the AI visibility dashboard and a bulk update flow for many store locations.",
+    "On the backend he builds Node.js and Express.js services with REST APIs and MongoDB, and has PHP experience from earlier roles. He designs data synchronization workflows and plans for failures so other services stay available.",
+    "He leads a team of eight engineers and testers across frontend, backend and QA. He sets technical direction, reviews designs and code before they merge, mentors teammates and coordinates production releases.",
+    "He is Technical Lead, Full Stack & Microservices at SingleInterface. He joined in July 2019 as a Senior UI Developer and has led the team since January 2024, building Node.js microservices, integrating language models and managing Jenkins pipelines for AWS deployments.",
+    "He has 12+ years in web development. He joined SingleInterface in 2019 as a Senior UI Developer and has been Technical Lead since January 2024. Before that he worked at Tangence, WebMazix, Olive e-Business and New India Solutions, starting as an HTML developer in 2012.",
+    "Backend: Node.js, Express.js, REST APIs, MongoDB and PHP. Frontend: React.js, Next.js, JavaScript, Redux Toolkit and RTK Query. Delivery: microservices, system design, AWS, Jenkins CI/CD and Git. AI: LLM integration, RAG, agentic workflows and reusable agent skills.",
+    "His selected work covers ten projects: AI visibility, Image Protection, AI photo scanning, event-driven architecture, Profile Protection, data synchronization, credit-based billing, bulk location updates, end-to-end testing, and releases & CI/CD.",
+    "He holds a B.Tech in Information Technology from UPTU, Lucknow (2008–2012) and completed a Java certification at Ducat (2012–2013).",
+    "Email him at dy0572@gmail.com, or use the Get in touch button at the top of the page.",
+    "Availability, notice period and compensation are best discussed with him directly. Email him at dy0572@gmail.com.",
+    "He pairs 12+ years of full-stack delivery with team leadership: he leads eight engineers, is driving a monolith-to-microservices migration, and ships AI features end to end, from Node.js services to React interfaces."
+  ],
+  "portfolioChat": "The portfolio runs on GitHub Pages. Its hero chat uses a Cloudflare Worker and Llama 3.2 3B Instruct with a dedicated public profile. Local answers are available if the model is unavailable."
+}
