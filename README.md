@@ -89,7 +89,7 @@ Because of the last check, never write a literal `href="#` inside the second scr
 
 ## Content decisions
 
-- **Years.** The site says 12+ years, though the résumé says 14. Keep 12+ unless Dharmendra changes it.
+- **Years.** Use 12+ years consistently in the résumé, portfolio and chatbot.
 - **Internal details.** Internal product code names, table names, ticket IDs and internal links stay off the site. Projects are described by what they do.
 - **AI visibility.** Dharmendra built the dashboard and moved it onto the shared microservice. Other engineers built the service itself, so keep that wording.
 - **Agent answers.** They are written in the third person and only restate what the page says.
