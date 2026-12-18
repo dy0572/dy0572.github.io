@@ -133,7 +133,7 @@ const work=[['AI visibility','Brand presence in AI answers'],['Image Protection'
 const spin='⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏',reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,hold=new Promise(()=>{});
 let visible=true,stopped=false,busy=false;
 if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting}).observe(box);
-// The simulation waits while paused or off screen. A question stops it for good; a reload starts it again.
+// The simulation waits while paused or off screen. Input focus stops it for good; a reload starts it again.
 const wait=ms=>stopped?hold:reduce?null:new Promise(done=>{const tick=()=>{if(stopped)return;if(hero.classList.contains('paused')||!visible||document.hidden)setTimeout(tick,250);else setTimeout(()=>{if(!stopped)done()},ms)};tick()});
 const sleep=ms=>reduce?null:new Promise(r=>setTimeout(r,ms));
 const down=()=>{log.scrollTop=log.scrollHeight};
@@ -185,7 +185,7 @@ const kb=[
 ['backend nodejs node express api apis rest mongodb mongo database php server','','back end|rest api',`On the backend he builds Node.js and Express.js services with REST APIs and MongoDB, and has PHP experience from earlier roles. He designs data synchronization workflows and plans for failures so other services stay available.`,'Technical skills','#skills'],
 ['team lead leading leader leadership manage manager management mentor mentoring people member','size review','team size|how many people|code review|tech lead|technical lead',`He leads a team of eight engineers and testers across frontend, backend and QA. He sets technical direction, reviews designs and code before they merge, mentors teammates and coordinates production releases.`,'Experience','#experience'],
 ['singleinterface company employer job role position designation current currently','work working organisation organization office now title','where do you work|where does he work|single interface|current role|current job|right now|these days|what do you do|what does he do|kahan kaam|kaha kaam|kya karte',`He is Technical Lead, Full Stack & Microservices at SingleInterface. He joined in July 2019 as a Senior UI Developer and has led the team since January 2024, building Node.js microservices, integrating language models and managing Jenkins pipelines for AWS deployments.`,'Experience','#experience'],
-['experience year career history previous past companies saal','background worked','how many years|how long|work experience|years of experience|previous companies|past companies|kitne saal|kitna experience',`He has 12+ years in web development. He joined SingleInterface in 2019 as a Senior UI Developer and has been Technical Lead since January 2024. Before that he worked at Tangence, WebMazix, Olive e-Business and New India Solutions, starting as an HTML developer in 2012.`,'Experience','#experience'],
+['experience year career history previous past companies saal','background worked','how much experience|how much exp|how many years|how long|work experience|years of experience|previous companies|past companies|kitne saal|kitna experience',`He has 12+ years in web development. He joined SingleInterface in 2019 as a Senior UI Developer and has been Technical Lead since January 2024. Before that he worked at Tangence, WebMazix, Olive e-Business and New India Solutions, starting as an HTML developer in 2012.`,'Experience','#experience'],
 ['skill stack technology technologies tech tool language expertise expert proficient','know knowledge','tech stack|programming language|what do you know|technical skill',`Backend: Node.js, Express.js, REST APIs, MongoDB and PHP. Frontend: React.js, Next.js, JavaScript, Redux Toolkit and RTK Query. Delivery: microservices, system design, AWS, Jenkins CI/CD and Git. AI: LLM integration, RAG, agentic workflows and reusable agent skills.`,'Technical skills','#skills'],
 ['project portfolio built achievement accomplishment proud showcase','build work','selected work|your work|his work|working on|what have you built|what has he built|case study',`His selected work covers ten projects: AI visibility, Image Protection, AI photo scanning, event-driven architecture, Profile Protection, data synchronization, credit-based billing, bulk location updates, end-to-end testing, and releases & CI/CD.`,'Selected work','#work'],
 ['education degree college university btech graduate graduation qualification certification certificate java uptu ducat padhai study studied','course','information technology|b tech',`He holds a B.Tech in Information Technology from UPTU, Lucknow (2008–2012) and completed a Java certification at Ducat (2012–2013).`,'Education','#education'],
@@ -201,25 +201,36 @@ const miss='I couldn’t find that on this portfolio. Try asking about his exper
 const match=q=>{const toks=words(q),str=' '+toks.join(' ')+' ';let hit=null,top=0;
 for(const e of kb){let n=0;for(const p of e.P)if(str.includes(p))n+=3;for(const t of toks)n+=e.S.some(k=>same(t,k))?2:e.W.some(k=>same(t,k))?1:0;if(n>=e.min&&n>top){hit=e;top=n}}
 return{hit,terms:norm(q).split(' ').filter(t=>t&&!skip.has(stem(t))).slice(0,4).join(' ')||norm(q).slice(0,24)}};
+function startChat(){
+if(stopped)return;
+stopped=true;
+log.textContent='';
+log.classList.add('qa');
+title.textContent='agent · ask-dharmendra';
+status('ready',true);
+line('r','Ask about my experience, skills or projects.');
+}
+input.addEventListener('focus',startChat);
 form.addEventListener('submit',async e=>{
 e.preventDefault();const q=input.value.trim().slice(0,200);if(!q||busy)return;
 busy=true;input.value='';
-if(!stopped){stopped=true;log.textContent='';log.classList.add('qa');title.textContent='agent · ask-dharmendra'}
+startChat();
 status('thinking',false);line('u',q);
-const{hit,terms}=match(q);
+const {hit}=match(q);
+const totalExperience=/^(?:how much (?:work |professional )?(?:experience|exp|experiance)|how many years of (?:work )?experience|total experience)(?: (?:do you have|you have|does he have|does dharmendra have))?$/i.test(q.replace(/[?.!]+$/,'').trim());
 let answer='';
-try{
+if(!totalExperience)try{
 const response=await fetch('https://portfolio-chat.dy0572.workers.dev/',{
 method:'POST',body:q,credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)
 });
 if(response.ok&&response.headers.get('content-type')?.startsWith('text/plain'))answer=(await response.text()).trim();
 }catch{/* Keep local answers available offline or when the quota is exhausted. */}
-line('r',answer?'Cloudflare AI · Check details against the portfolio':hit?'Portfolio · '+hit.src:'No match on this portfolio');
-const text=answer||hit?.a||'I couldn’t find that on this portfolio. Try one of these:',a=line('a');
+line('r',answer?'Cloudflare AI · Check details against the portfolio':totalExperience?'Portfolio · Experience':hit?'Portfolio · '+hit.src:'No match on this portfolio');
+const text=(totalExperience?'Dharmendra has 12+ years of experience in web development. He started in December 2012 and has been a Technical Lead at SingleInterface since January 2024.':answer)||hit?.a||'I couldn’t find that on this portfolio. Try one of these:',a=line('a');
 for(const w of text.split(' ')){a.textContent+=(a.textContent?' ':'')+w;down();await sleep(24)}
 if(hit&&hit.to)line('k','Open '+hit.src).dataset.go=hit.to;
-if(!answer&&!hit){const g=line('g');ideas.forEach(([label,prompt],i)=>{if(i)g.append(' · ');const b=document.createElement('span');b.className='q';b.dataset.q=prompt;b.textContent=label;g.append(b)});down()}
-const said=answer||hit?.a||miss;live.textContent='';setTimeout(()=>{live.textContent=said},60);
+if(!totalExperience&&!answer&&!hit){const g=line('g');ideas.forEach(([label,prompt],i)=>{if(i)g.append(' · ');const b=document.createElement('span');b.className='q';b.dataset.q=prompt;b.textContent=label;g.append(b)});down()}
+const said=totalExperience||answer||hit?text:miss;live.textContent='';setTimeout(()=>{live.textContent=said},60);
 status('answered',true);busy=false});
 run()})();
 </script></body></html>
