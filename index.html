@@ -105,41 +105,41 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 #project-copy p:first-child{color:#f4f1ff;border-bottom:1px solid #383548;padding-bottom:20px;font-size:1.04rem}
 #work details>h4{margin:18px 16px 0}
 
-.career h2{margin-bottom:12px}
-.career .career-intro{max-width:66ch;color:#c4c3cf;margin:0 0 32px}
-#jobs{--track:clamp(190px,20vw,245px);--pad:26px}
-#jobs details{padding:0;border:0;position:relative}
-#jobs details:before{content:"";position:absolute;left:var(--track);top:0;bottom:0;width:1px;background:#39344d;pointer-events:none}
-#jobs details:first-child:before{top:32px}
-#jobs details:last-child:before{bottom:auto;height:32px}
-#jobs summary{display:grid;grid-template-columns:var(--track) 1fr 38px;gap:0;position:relative;align-items:start;padding:18px 0}
-#jobs summary:before{content:"";position:absolute;left:var(--track);top:32px;transform:translate(-50%,-50%);width:8px;height:8px;background:#151222;border:2px solid #79649e;border-radius:50%}
-#jobs details[open] summary:before{background:#c2aaff;border-color:#c2aaff;box-shadow:0 0 0 5px #ac85ff20}
-#jobs summary:after{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#1b1927;color:#bda6ff;font:400 21px/1 Arial;justify-self:end}
-#jobs summary div{padding:0 var(--pad)}
-#jobs h3{font-size:clamp(17px,1.55vw,21px);font-weight:550;line-height:1.4}
-#jobs small{display:block;font-size:15px;margin-top:3px}
-#jobs .dates{font-size:14px;line-height:28px;font-variant-numeric:tabular-nums;color:#bbb8cc}
-#jobs details:first-child .dates,#jobs summary:hover h3,#jobs details[open] h3{color:#c6afff}
-#jobs summary:focus-visible{outline:2px solid #af95ff;outline-offset:3px}
-.role-copy{margin:0 0 0 calc(var(--track) + var(--pad));padding:0 40px 24px 0;max-width:76ch;color:#d2cfdf}
-.role-copy p,.role-copy ul{margin:0}
-.role-copy ul{padding-left:19px}
-.role-copy li+li{margin-top:8px}
-.role-copy li::marker{color:#af95ff}
-.role-copy a{display:inline-block;margin-top:16px;font-size:15px;color:#ba9fff}
-.role-copy a:hover{text-decoration:underline}
-@media(max-width:720px){
-#jobs{--track:6px;--pad:22px}
-#jobs summary{grid-template-columns:1fr 34px;padding:14px 0}
-#jobs .dates{padding-left:28px;line-height:24px;font-size:13px}
-#jobs summary div{grid-column:1;padding:3px 8px 0 28px}
-#jobs summary:after{grid-column:2;grid-row:1/3;align-self:center}
-#jobs summary:before{top:26px}
-#jobs details:first-child:before{top:26px}
-#jobs details:last-child:before{height:26px}
-.role-copy{padding-right:0;font-size:15px}
-.career .career-intro{margin-bottom:16px}
+#jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 5%;row-gap:30px;position:relative}
+.stop{position:relative;display:flex;align-items:center;flex-direction:column;gap:5px;height:124px;padding:30px 4px 4px;border:0;background:none;color:#f5f2ff;cursor:pointer;font:inherit;text-align:center}
+.stop strong{font-size:clamp(16px,1.7vw,21px);line-height:1.25;font-weight:550;letter-spacing:-.025em}
+.stop time{font-size:14px;color:#c2bed3}
+.stop:before{content:"";position:absolute;top:8px;left:0;right:0;border-top:2px solid #7460a9;pointer-events:none}
+.stop:first-child:before{left:50%}
+.stop:last-child:before{left:50%}
+.stop i{position:absolute;top:9px;left:50%;transform:translate(-50%,-50%);width:16px;height:16px;background:#171225;border:3px solid #b29af7;border-radius:50%;box-shadow:0 0 0 5px #171326;z-index:1}
+.stop:last-child i,.stop:is(:hover,:focus-visible,[aria-expanded=true]) i{background:#e1d5ff;box-shadow:0 0 0 6px #37275b,0 0 22px #ab8affaa}
+.stop:is(:hover,:focus-visible,[aria-expanded=true]) strong{color:#c7b4ff}
+.stop:focus-visible{outline:2px solid #af95ff;outline-offset:6px;border-radius:12px}
+.stop:nth-child(4){grid-area:2/3}
+.stop:nth-child(5){grid-area:2/2}
+.stop:nth-child(6){grid-area:2/1}
+.stop:nth-child(3):after{content:"";position:absolute;top:8px;left:100%;height:152px;width:15%;border:2px solid #7460a9;border-left:none;border-radius:0 90px 90px 0;pointer-events:none}
+#role-info{padding:22px clamp(16px,3vw,34px);border:1px solid #40365b;border-radius:16px;background:linear-gradient(115deg,#1d172e,#11111d);scroll-margin-top:20px}
+#role-info button{float:right;background:#302644;color:#e1d4ff;padding:9px 14px;border:0;border-radius:20px;cursor:pointer}
+#role-info h3{color:#c4adff;margin-right:80px}
+#role-info h4{margin:18px 0 4px;font-size:17px}
+#role-info small{color:#c0bcd2}
+#role-info p,#role-info ul{margin:8px 0;max-width:80ch;color:#d6d3e1}
+#role-info ul{padding-left:20px}
+@media(max-width:760px){
+#jobs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
+.stop{height:116px;padding:27px 3px 0}
+.stop strong{font-size:15px}
+.stop time{font-size:12px;line-height:1.3}
+.stop:nth-child(3){grid-area:2/2}
+.stop:nth-child(4){grid-area:2/1}
+.stop:nth-child(5){grid-area:3/1}
+.stop:nth-child(6){grid-area:3/2}
+.stop:last-child:before{left:0;right:50%}
+.stop:nth-child(3):after{content:none}
+.stop:nth-child(2):after,.stop:nth-child(4):after{content:"";position:absolute;top:8px;left:100%;height:134px;width:10%;border:2px solid #7460a9;border-left:none;border-radius:0 70px 70px 0;pointer-events:none}
+.stop:nth-child(4):after{left:auto;right:100%;transform:scaleX(-1)}
 }
 </style></head>
 <body id="top"><header><a class="logo" href="#top" aria-label="Dharmendra Kumar home">DK<span>.</span></a><nav><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#focus">Expertise</a><a href="blog/">Blog</a></nav><a class="button" href="#contact"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a></header>
@@ -196,7 +196,7 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 <details data-title="Testing bulk edits without publishing changes" data-art="work8"><summary><svg viewBox="0 0 24 24"><path d="M9 3h6m-5 0v6l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3M7 15h10"/></svg><h3>End-to-end testing</h3><p>I automated browser tests for the bulk update flows with Playwright.</p></summary><h4>What the tests cover</h4><p>The bulk editor combines store selection, input and a path toward approval or publishing. I use Playwright to exercise the workflow in a browser so the test covers how those steps work together.</p><h4>Where automation stops</h4><p>The tests run from a separate repository and stop before a live publish. That boundary lets the team check the path leading to publication without changing a customer’s public listing.</p><h4>Investigating a failure</h4><p>I use a reusable agent skill to run the suite and inspect failure snapshots. The first question is whether the interface changed in a way the test no longer recognizes or whether the product itself stopped behaving as expected. That distinction guides the next fix.</p></details>
 <details data-title="Taking a change from code review to rollout" data-art="work9"><summary><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><h3>Releases &amp; CI/CD</h3><p>I coordinate my team’s production releases and manage the Jenkins pipelines that deploy to AWS.</p></summary><h4>Before the merge</h4><p>I review designs and code with the team before changes merge. Part of that review is understanding which customer workflows a change affects and whether it needs a staged rollout.</p><h4>From Jenkins to AWS</h4><p>I manage the Jenkins pipelines that deploy our changes to AWS and coordinate the team’s production releases. The deployment makes the code available in the production environment.</p><h4>Controlling who sees a feature</h4><p>Brand-level feature flags let us decide separately when a customer sees the new behavior. For example, a new workflow can be enabled for selected brands while others continue using the existing experience until the wider rollout.</p></details>
 </div></section>
-<section class="career" id="experience"><h2>Experience<span>.</span></h2><p class="career-intro">12+ years in web development, from building my first HTML layouts to leading a team of eight at SingleInterface.</p><div id="jobs"></div></section>
+<section class="career" id="experience"><h2>Experience<span>.</span></h2><div id="jobs" aria-label="Career timeline"></div><div id="role-info" hidden></div></section>
 <section id="skills"><h2>Technical skills<span>.</span></h2><div class="skills"><div><h3>Backend &amp; data</h3><p>Node.js, Express.js, REST APIs, MongoDB, PHP, database design and synchronization</p></div><div><h3>Frontend</h3><p>React.js, Next.js, JavaScript, Redux Toolkit, RTK Query, HTML, CSS, jQuery, real-time dashboards and SEO</p></div><div><h3>Architecture &amp; delivery</h3><p>Microservices, system design, AWS, Jenkins, CI/CD, Git and Agile delivery</p></div><div><h3>Generative AI &amp; agents</h3><p>LLM integration, retrieval-augmented generation (RAG), agentic coding workflows, reusable agent skills for repetitive tasks and rapid prototyping through vibe coding</p></div></div></section>
 <section id="education"><h2>Education &amp; training<span>.</span></h2><div class="skills"><div><h3>B.Tech in Information Technology</h3><p>UPTU, Lucknow · Jul 2008 – Jun 2012</p></div><div><h3>Java Certification</h3><p>Ducat · Jul 2012 – Dec 2013</p></div></div></section>
 <section id="contact"><h2>Get in touch<span>.</span></h2><a href="mailto:dy0572@gmail.com">dy0572@gmail.com</a></section></main><footer><span>© Dharmendra Kumar</span><a href="#top">Back to top</a></footer>
@@ -221,13 +221,40 @@ const highlights=[
 'I’m leading the move from a monolith to Node.js microservices for Image Protection and integrating language models into enterprise workflows.',
 'I manage Jenkins pipelines for AWS deployments and use brand-level feature flags to roll out changes in stages.'
 ];
-document.querySelector('#jobs').innerHTML=roles.map(([company,title,date,body],i)=>{
-const [role,city]=title.split(' · ');
-return `<details ${i===0?'open':''}>
-<summary><span class="dates">${date}</span><div><h3>${role}</h3><small>${company}${city?' · '+city:''}</small></div></summary>
-<div class="role-copy">${i===0?'<ul>'+highlights.map(item=>'<li>'+item+'</li>').join('')+'</ul><a href="#work">View selected projects ↗</a>':'<p>'+body+'</p>'}</div>
-</details>`
-}).join('')
+const journey=[[6],[5],[4],[3],[2],[0,1]];
+const stops=document.querySelector('#jobs'),info=document.querySelector('#role-info');
+let currentStop;
+function hideRole(){
+if(currentStop)currentStop.setAttribute('aria-expanded','false');
+info.hidden=true;
+currentStop?.focus({preventScroll:true});
+currentStop=null;
+}
+journey.forEach(group=>{
+const [company,,period]=roles[group[0]];
+const dates=group.length===1?period:roles[group[1]][2].split(' – ')[0]+' – Present';
+const btn=document.createElement('button');
+btn.className='stop';
+btn.setAttribute('aria-controls','role-info');
+btn.setAttribute('aria-expanded','false');
+btn.innerHTML=`<i aria-hidden="true"></i><strong>${company}</strong><time>${dates}</time>`;
+stops.append(btn);
+btn.onclick=()=>{
+if(currentStop===btn)return hideRole();
+currentStop?.setAttribute('aria-expanded','false');
+currentStop=btn;
+btn.setAttribute('aria-expanded','true');
+info.innerHTML=`<button type="button">Close ×</button><h3>${company}</h3>`+group.map(i=>{
+const [,title,date,body]=roles[i];
+return `<h4>${title}</h4><small>${date}</small>`+(i===0?'<ul>'+highlights.map(t=>'<li>'+t+'</li>').join('')+'</ul>':'<p>'+body+'</p>');
+}).join('');
+info.hidden=false;
+info.querySelector('button').onclick=hideRole;
+info.querySelector('button').focus({preventScroll:true});
+if(info.getBoundingClientRect().bottom>innerHeight)info.scrollIntoView({block:'nearest'});
+};
+});
+info.addEventListener('keydown',e=>{if(e.key==='Escape')hideRole()});
 </script>
 <script>
 (()=>{
