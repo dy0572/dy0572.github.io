@@ -34,3 +34,13 @@ body.listing{width:min(90%,1160px)}
 .listing .entry h2{font-size:clamp(20px,2.4vw,25px);font-weight:500;letter-spacing:-.02em;margin:16px 0 10px;line-height:1.2}
 .listing .entry p{margin:10px 0 14px}
 .listing .entry strong{font-size:15px;font-weight:500}
+.chat{ --art:url("chat.svg"); --glow:#b799ff24 }
+.search{ --art:url("search.svg"); --glow:#6ddacb24 }
+.ideas{ --art:url("ideas.svg"); --glow:#ffa98924 }
+.entry,article{position:relative;isolation:isolate}
+.entry::before,article::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:0 0 auto auto;width:100%;height:170px;border-radius:inherit;background:radial-gradient(ellipse at 90% 0,var(--glow),transparent 66%)}
+.entry::after,article::after{content:"";position:absolute;z-index:-1;pointer-events:none;top:6px;right:4px;width:min(40%,144px);aspect-ratio:5/3;background:var(--art) center/contain no-repeat;opacity:.54}
+.entry .meta{padding-right:35%}
+article::before{top:-36px;border-radius:24px;height:260px}
+article::after{top:14px;width:min(46%,260px);opacity:.19}
+@media(max-width:400px){.entry::after{width:35%;top:14px}.entry .meta{font-size:12px;padding-right:32%}}
