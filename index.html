@@ -113,7 +113,18 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 .stop:first-child:before{left:50%}
 .stop:last-child:before{left:50%}
 .stop i{position:absolute;top:9px;left:50%;transform:translate(-50%,-50%);width:16px;height:16px;background:#171225;border:3px solid #b29af7;border-radius:50%;box-shadow:0 0 0 5px #171326;z-index:1}
-.stop:last-child i,.stop:is(:hover,:focus-visible,[aria-expanded=true]) i{background:#e1d5ff;box-shadow:0 0 0 6px #37275b,0 0 22px #ab8affaa}
+.stop:first-child i,.stop:is(:hover,:focus-visible,[aria-expanded=true]) i{background:#e1d5ff;box-shadow:0 0 0 6px #37275b,0 0 22px #ab8affaa}
+.stop:first-child{background:radial-gradient(ellipse at 50% 10%,#965cff38,transparent 72%)}
+.stop:first-child strong{color:#d8c4ff;font-weight:700}
+.stop:first-child time{color:#dfd3ff}
+.stop:before{border:0;height:2px;background:linear-gradient(to right,var(--from),var(--to))}
+.stop:nth-child(1){--from:#c8a5ff;--to:#ae8df1}
+.stop:nth-child(2){--from:#ae8df1;--to:#9578d5}
+.stop:nth-child(3){--from:#9578d5;--to:#7460a9}
+.stop:nth-child(4){--from:#67558e;--to:#7460a9}
+.stop:nth-child(5){--from:#574975;--to:#67558e}
+.stop:nth-child(6){--from:#443a60;--to:#574975;color:#cac5d8}
+.stop:not(:first-child) i{border-color:var(--from)}
 .stop:is(:hover,:focus-visible,[aria-expanded=true]) strong{color:#c7b4ff}
 .stop:focus-visible{outline:2px solid #af95ff;outline-offset:6px;border-radius:12px}
 .stop:nth-child(4){grid-area:2/3}
@@ -140,6 +151,10 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 .stop:nth-child(3):after{content:none}
 .stop:nth-child(2):after,.stop:nth-child(4):after{content:"";position:absolute;top:8px;left:100%;height:134px;width:10%;border:2px solid #7460a9;border-left:none;border-radius:0 70px 70px 0;pointer-events:none}
 .stop:nth-child(4):after{left:auto;right:100%;transform:scaleX(-1)}
+.stop:nth-child(2){--to:#7460a9}
+.stop:nth-child(3){--from:#7460a9;--to:#7460a9}
+.stop:nth-child(5){--from:#7460a9;--to:#574975}
+.stop:nth-child(6){--from:#574975;--to:#443a60}
 }
 </style></head>
 <body id="top"><header><a class="logo" href="#top" aria-label="Dharmendra Kumar home">DK<span>.</span></a><nav><a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#focus">Expertise</a><a href="blog/">Blog</a></nav><a class="button" href="#contact"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a></header>
@@ -222,7 +237,7 @@ const highlights=[
 'I built an AI visibility dashboard for tracking brand mentions and citations across AI assistants, along with scheduled scans that flag business photos for human review.',
 'I designed credit-based billing for AI jobs and built a React workflow for bulk updates across 6,000+ store locations, with Playwright tests covering the update flow.'
 ];
-const journey=[[6],[5],[4],[3],[2],[0,1]];
+const journey=[[0,1],[2],[3],[4],[5],[6]];
 const stops=document.querySelector('#jobs'),info=document.querySelector('#role-info');
 let currentStop;
 function hideRole(){
