@@ -215,3 +215,9 @@ html,body{overflow-x:clip}
 #project-copy .study .reply>p{margin-bottom:8px}
 #project-copy .study-chat .answer>div{border:0;padding:0}
 #project-copy .study :is(.reply,.answer)>p{border:0;padding:0}
+
+/* Close the demos, and bring them back. */
+.showcase-open{margin:0 0 24px;padding:9px 18px;font:inherit;font-size:14px;color:#ccc6e1;background:#211d31;border:1px solid #49405f;border-radius:99px;cursor:pointer;scroll-margin-top:32px}
+.showcase-open:hover{background:#413463}
+.showcase-controls button:focus-visible,.showcase-open:focus-visible{outline:2px solid #b699ff;outline-offset:2px}
+@media(max-width:800px){.showcase-skip{display:none}}
