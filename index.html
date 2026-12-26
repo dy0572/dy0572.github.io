@@ -138,6 +138,8 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 #role-info small{color:#c0bcd2}
 #role-info p,#role-info ul{margin:8px 0;max-width:80ch;color:#d6d3e1}
 #role-info ul{padding-left:20px}
+#role-info .company-link{display:inline-block;margin-top:14px;color:#c9b5ff;text-decoration:underline;text-underline-offset:4px;font-size:.95rem}
+#role-info .company-link:hover{color:white}
 @media(max-width:760px){
 #jobs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}
 .stop{height:116px;padding:27px 3px 0}
@@ -246,6 +248,13 @@ info.hidden=true;
 currentStop?.focus({preventScroll:true});
 currentStop=null;
 }
+const companyLinks = {
+  'SingleInterface': ['https://www.singleinterface.com/', 'Visit company website'],
+  'Tangence': ['https://www.tangence.in/', 'Visit company website'],
+  'WebMazix': ['https://in.linkedin.com/company/webmazix', 'View company on LinkedIn'],
+  'Olive e-Business Pvt. Ltd.': ['https://www.olive.in/contact-us', 'Visit company website'],
+  'New India Solutions': ['https://craft.co/new-india-solutions-company', 'View company profile on Craft']
+};
 journey.forEach(group=>{
 const [company,,period]=roles[group[0]];
 const dates=group.length===1?period:roles[group[1]][2].split(' – ')[0]+' – Present';
@@ -264,6 +273,14 @@ info.innerHTML=`<button type="button">Close ×</button><h3>${company}</h3>`+grou
 const [,title,date,body]=roles[i];
 return `<h4>${title}</h4><small>${date}</small>`+(i===0?'<ul>'+highlights.map(t=>'<li>'+t+'</li>').join('')+'</ul>':'<p>'+body+'</p>');
 }).join('');
+const [website, label] = companyLinks[company];
+const link = document.createElement('a');
+link.className = 'company-link';
+link.href = website;
+link.target = '_blank';
+link.rel = 'noopener noreferrer';
+link.textContent = label + ' ↗';
+info.append(link);
 info.hidden=false;
 info.querySelector('button').onclick=hideRole;
 info.querySelector('button').focus({preventScroll:true});
