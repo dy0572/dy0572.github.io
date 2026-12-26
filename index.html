@@ -259,7 +259,7 @@ const companyLinks = {
 };
 journey.forEach(group=>{
 const [company,title,period]=roles[group[0]];
-const role=group.length>1?'Senior UI Developer → Technical Lead':title.split(' · ')[0].split(' – ')[0];
+const role=company==='SingleInterface'?'Software Engineer':title.split(' · ')[0].split(' – ')[0];
 const dates=group.length===1?period:roles[group[1]][2].split(' – ')[0]+' – Present';
 const btn=document.createElement('button');
 btn.className='stop';
