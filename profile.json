@@ -1,12 +1,12 @@
 {
   "overview": "Dharmendra Kumar is a Senior Full Stack Developer and Technical Lead in New Delhi with 12+ years in web development. He leads a team of eight at SingleInterface, building Node.js microservices and integrating large language models into enterprise applications.",
   "career": [
-    "SingleInterface | Technical Lead, Full Stack & Microservices | Jan 2024 – Present | I lead eight engineers and testers across frontend, backend and QA. I review designs and code, mentor teammates and coordinate production releases. I also integrate language models into enterprise workflows and manage Jenkins pipelines for AWS deployments.",
-    "SingleInterface | Senior UI Developer | Jul 2019 – Dec 2023 | I built reusable JavaScript components, planned integrations with product and backend teams, and diagnosed performance bottlenecks in production.",
-    "Tangence | Senior UI Developer | Sep 2017 – Jul 2019 | I built custom JavaScript applications and WordPress themes, extended PHP backends and reviewed third-party libraries for performance and security.",
+    "SingleInterface | Full Stack Developer | Sep 2024 – Present | I lead eight engineers and testers across frontend, backend and QA. I review designs and code, mentor teammates and coordinate production releases. I also integrate language models into enterprise workflows and manage Jenkins pipelines for AWS deployments.",
+    "SingleInterface | Senior UI Developer | Jul 2019 – Sep 2024 | I built reusable JavaScript components, planned integrations with product and backend teams, and diagnosed performance bottlenecks in production.",
+    "Tangence | Senior Web Developer | Sep 2017 – Jul 2019 | I built custom JavaScript applications and WordPress themes, extended PHP backends and reviewed third-party libraries for performance and security.",
     "WebMazix | HTML Developer · Noida | Sep 2016 – Aug 2017 | I converted mockups into responsive interfaces, integrated third-party APIs and tested WordPress, HubSpot and PHP sites across browsers.",
     "Olive e-Business Pvt. Ltd. | Web Developer · New Delhi | Nov 2014 – Aug 2016 | I built interfaces for WordPress, HubSpot and custom editing tools, and maintained the PHP code behind them.",
-    "Tangence | HTML Developer · Noida | Apr 2013 – Oct 2015 | I translated designs into semantic HTML and reusable CSS and refined interactions as business workflows changed.",
+    "Tangence | HTML Developer · Noida | Apr 2013 – Oct 2014 | I translated designs into semantic HTML and reusable CSS and refined interactions as business workflows changed.",
     "New India Solutions | HTML Developer · New Delhi | Dec 2012 – Apr 2013 | I developed frontend features and customized layouts for WordPress and HubSpot portals."
   ],
   "details": [
@@ -27,8 +27,8 @@
     "On the frontend he works with React.js, Next.js, JavaScript, Redux Toolkit and RTK Query, plus HTML, CSS and SEO. Recent examples are the AI visibility dashboard and a bulk update flow for many store locations.",
     "On the backend he builds Node.js and Express.js services with REST APIs and MongoDB, and has PHP experience from earlier roles. He designs data synchronization workflows and plans for failures so other services stay available.",
     "He leads a team of eight engineers and testers across frontend, backend and QA. He sets technical direction, reviews designs and code before they merge, mentors teammates and coordinates production releases.",
-    "He is Technical Lead, Full Stack & Microservices at SingleInterface. He joined in July 2019 as a Senior UI Developer and has led the team since January 2024, building Node.js microservices, integrating language models and managing Jenkins pipelines for AWS deployments.",
-    "He has 12+ years in web development. He joined SingleInterface in 2019 as a Senior UI Developer and has been Technical Lead since January 2024. Before that he worked at Tangence, WebMazix, Olive e-Business and New India Solutions, starting as an HTML developer in 2012.",
+    "He is Full Stack Developer at SingleInterface. He joined in July 2019 as a Senior UI Developer and moved into full-stack development in September 2024, building Node.js microservices, integrating language models and managing Jenkins pipelines for AWS deployments.",
+    "He has 12+ years in web development. He joined SingleInterface in 2019 as a Senior UI Developer and has been a Full Stack Developer since September 2024. Before that he worked at Tangence, WebMazix, Olive e-Business and New India Solutions, starting as an HTML developer in 2012.",
     "Backend: Node.js, Express.js, REST APIs, MongoDB and PHP. Frontend: React.js, Next.js, JavaScript, Redux Toolkit and RTK Query. Delivery: microservices, system design, AWS, Jenkins CI/CD and Git. AI: LLM integration, RAG, agentic workflows and reusable agent skills.",
     "His selected work covers ten projects: AI visibility, Image Protection, AI photo scanning, event-driven architecture, Profile Protection, data synchronization, credit-based billing, bulk location updates, end-to-end testing, and releases & CI/CD.",
     "He holds a B.Tech in Information Technology from UPTU, Lucknow (2008–2012) and completed a Java certification at Ducat (2012–2013).",

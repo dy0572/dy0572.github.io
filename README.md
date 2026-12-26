@@ -128,7 +128,6 @@ Do not upload the résumé notes, originals/, README.md, .claude/, Archive.zip o
 
 - The email address (dy0572@gmail.com) and the portrait are fine to show publicly.
 - SingleInterface is comfortable with the Selected work details: the Google Business Profile photo review, the EventBridge and SQS design, and credit billing.
-- The overlapping Tangence and Olive e-Business dates on the résumé are correct.
 
 ## Possible next steps
 
