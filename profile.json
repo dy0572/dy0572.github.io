@@ -12,7 +12,7 @@
   "details": [
     "His Experience section lists every role since 2012. For his full résumé, email him at dy0572@gmail.com.",
     "He built the dashboard and migrated AI Visibility from a monolith to a standalone microservice. It shows how brands appear in answers from ChatGPT, Gemini, Claude and Perplexity: a visibility score, AI mentions and citations, trends over time, and a prompt library where teams add, import and run the questions they track.",
-    "Image Protection reviews photos on brands’ Google Business Profile listings. He migrated it from a monolith into a standalone Node.js microservice, and built scheduled scans in which an AI model classifies photos so flagged ones can be reported for removal.",
+    "He built the frontend and backend for Image Protection and migrated it to a standalone Node.js microservice. It helps businesses review user-uploaded photos on Google Maps across locations, flag inappropriate images and request removal from Google.",
     "He is working on the design that moves Image Protection onto Amazon EventBridge and SQS. It covers how events flow between services, how tables migrate and what each team needs to provide, so the work can be planned before code changes.",
     "He built the credit flow that charges brands for AI features through a shared credit service. Credits are held before a job starts, charged when it finishes and released if it fails, and idempotency keys prevent double charges.",
     "He is based in New Delhi, India. For questions about relocation or remote work, email him at dy0572@gmail.com.",
