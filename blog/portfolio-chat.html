@@ -9,15 +9,15 @@
 <main><article class="chat">
 <div class="meta"><span>AI &amp; web development</span><time datetime="2026-12-18">18 December 2026</time></div>
 <h1>Why my portfolio chat answers some questions without AI<span>.</span></h1>
-<p>The first paragraph of my portfolio says I have 12+ years of experience in web development. A few inches away, the chat struggled with a simple question.</p>
+<p>Near the top of my portfolio, it says I have 12+ years of experience. A few inches away, the chat struggled with a simple question.</p>
 <blockquote>How much experience you have?</blockquote>
 <p>The chat said it couldn’t find the answer. That’s a frustrating reply when the visitor can already see the number. It also gave me a useful test case for deciding when to call a language model.</p>
 <h2>Give predictable questions a direct answer</h2>
-<p>The browser checks for common ways of asking about total experience. For a match, it immediately shows the same 12+ years stated in my introduction, along with my first role’s start date and a link to the experience section. This works even when the AI service is unavailable.</p>
+<p>The browser checks for common ways of asking about total experience. For a match, it immediately shows the same 12+ years shown at the top of the page, along with my first role’s start date and a link to the experience section. This works even when the AI service is unavailable.</p>
 <p>The word “total” matters here. “How much experience do you have with React?” asks a different question. My career start date doesn’t tell you when I started using React, so the direct answer only handles a narrow set of phrases.</p>
 <h2>Give the model a focused source</h2>
 <p>For a question like “What did you do at WebMazix?”, the browser sends the question to a Cloudflare Worker. The Worker reads a public profile containing my roles, projects and skills, then sends those facts and the question to Llama 3.2 3B Instruct.</p>
-<p>This also solves a problem with my original page. JavaScript builds the employment timeline in the browser. A service that only reads the initial HTML can miss those jobs. The separate profile lists all seven roles explicitly. The trade-off is that I need to update it when my work changes.</p>
+<p>This also solved a problem with my original page. JavaScript built the employment timeline in the browser, so a service that only read the initial HTML could miss those jobs. I’ve since moved the timeline into the HTML. The separate profile is still useful because it gives the model one short source that lists all seven roles. The trade-off is that I need to update it when my work changes.</p>
 <h2>Plan for a failed request</h2>
 <p>If the request times out, the free allowance runs out or the model can’t answer, the browser searches a small set of prepared replies. When there’s no match, it suggests topics the visitor can explore.</p>
 <p>My most useful test is still that original question. I can disconnect the network after loading the page, focus the input to stop the demo, and ask it again. The answer should be the same.</p>
