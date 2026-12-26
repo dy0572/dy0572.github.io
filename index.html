@@ -128,6 +128,21 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 .stop:not(:first-child) i{border-color:var(--from)}
 .stop:is(:hover,:focus-visible,[aria-expanded=true]) strong{color:#c7b4ff}
 .stop:focus-visible{outline:2px solid #af95ff;outline-offset:6px;border-radius:12px}
+.stop:not(:last-child) .role-name::after{
+  content:"";
+  position:absolute;
+  left:var(--arrow-x,100%);
+  top:var(--arrow-y,9px);
+  width:9px;
+  height:9px;
+  border-right:2px solid #d3bcff;
+  border-bottom:2px solid #d3bcff;
+  transform:translate(-50%,-50%) rotate(calc(var(--arrow-angle,-45deg) + 180deg));
+  pointer-events:none;
+  z-index:1;
+}
+.stop:nth-child(3){--arrow-x:115%;--arrow-y:86px;--arrow-angle:45deg}
+.stop:nth-child(4),.stop:nth-child(5){--arrow-x:0%;--arrow-angle:135deg}
 .stop:nth-child(4){grid-area:2/3}
 .stop:nth-child(5){grid-area:2/2}
 .stop:nth-child(6){grid-area:2/1}
@@ -147,7 +162,10 @@ html:has(#project-panel[open]){overflow:hidden;scrollbar-gutter:stable}
 .stop strong{font-size:calc(13px + var(--step) * .8px)}
 .stop .role-name{font-size:13px}
 .stop time{font-size:12px;line-height:1.3}
-.stop:nth-child(3){grid-area:2/2}
+.stop:nth-child(2){--arrow-x:110%;--arrow-y:77px;--arrow-angle:45deg}
+.stop:nth-child(3){grid-area:2/2;--arrow-x:0%;--arrow-y:9px;--arrow-angle:135deg}
+.stop:nth-child(4){--arrow-x:-10%;--arrow-y:77px;--arrow-angle:45deg}
+.stop:nth-child(5){--arrow-x:100%;--arrow-angle:-45deg}
 .stop:nth-child(4){grid-area:2/1}
 .stop:nth-child(5){grid-area:3/1}
 .stop:nth-child(6){grid-area:3/2}
