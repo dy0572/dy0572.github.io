@@ -1,0 +1,31 @@
+.showcase{margin:0 0 40px}
+.showcase-top,.showcase-controls,.showcase-card,.showcase-meta{display:flex;align-items:center;gap:12px}
+.showcase-top,.showcase-meta{justify-content:space-between}
+.showcase-top{margin-bottom:16px}
+.showcase-top h3{font-size:1rem;letter-spacing:0;color:#ccc6e1}
+.showcase button{font:inherit;cursor:pointer;color:inherit;background:none;border:none;padding:0}
+.showcase-controls button{width:40px;height:40px;background:#211d31;border:1px solid #49405f;border-radius:50%;font-size:20px}
+.showcase-controls button:hover{background:#413463}
+.showcase-count{color:#c9c0dd;font-size:14px;font-variant-numeric:tabular-nums}
+.showcase-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:thin;scrollbar-color:#776494 #211e31;padding-bottom:12px}
+.showcase-card{flex:0 0 100%;min-width:0;scroll-snap-align:start;justify-content:space-between;background:radial-gradient(ellipse at right top,var(--wash),transparent 70%),#131220;border:1px solid #39334e;border-radius:20px;padding:clamp(20px,3vw,40px);gap:5%}
+.showcase-copy{flex:1}
+.showcase-copy small,.showcase-card .open-study{color:var(--ink);font-size:14px;font-weight:550}
+.showcase-copy h4{font-size:clamp(23px,2.4vw,33px);line-height:1.18;letter-spacing:-.035em;margin:12px 0}
+.showcase-copy p{color:#d1cfe0;margin:0 0 20px}
+.showcase-card .open-study:hover{text-decoration:underline}
+.study{color:#182033;background:#faf9ff;border-radius:14px;padding:20px;flex:0 0 48%;font:14px/1.45 system-ui,sans-serif;min-width:0}
+.study b{font-size:16px}
+.study small{color:#565572;font-size:12px}
+.study svg{display:block;width:100%;height:auto;stroke:none;fill:currentColor;margin:12px auto 4px}
+.study .sample-row{display:flex;justify-content:space-between;gap:8px;align-items:center;border-top:1px solid #dfddea;padding:13px 0}
+.study .sample-row:first-of-type{margin-top:14px}
+.study em{color:#554391;font-style:normal;font-weight:600}
+#project-copy .study{margin:18px 0}
+@media(max-width:800px){
+.showcase-card{flex-direction:column;align-items:stretch;gap:22px}
+.study{flex:auto;padding:16px}
+.showcase-controls{gap:7px}
+.showcase-top h3{font-size:14px}
+.showcase-copy p{font-size:15px}
+}

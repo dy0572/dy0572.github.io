@@ -11,8 +11,8 @@
   ],
   "details": [
     "His Experience section lists every role since 2012. For his full résumé, email him at dy0572@gmail.com.",
-    "He builds the AI visibility dashboard, which shows how brands appear in answers from ChatGPT, Gemini, Claude and Perplexity: a visibility score, AI mentions and citations, trends over time, and a prompt library where teams add, import and run the questions they track.",
-    "Image Protection reviews photos on brands’ Google Business Profile listings. He is moving it from a monolith into a standalone Node.js service, and built scheduled scans in which an AI model classifies photos so flagged ones can be reported for removal.",
+    "He built the dashboard and migrated AI Visibility from a monolith to a standalone microservice. It shows how brands appear in answers from ChatGPT, Gemini, Claude and Perplexity: a visibility score, AI mentions and citations, trends over time, and a prompt library where teams add, import and run the questions they track.",
+    "Image Protection reviews photos on brands’ Google Business Profile listings. He migrated it from a monolith into a standalone Node.js microservice, and built scheduled scans in which an AI model classifies photos so flagged ones can be reported for removal.",
     "He is working on the design that moves Image Protection onto Amazon EventBridge and SQS. It covers how events flow between services, how tables migrate and what each team needs to provide, so the work can be planned before code changes.",
     "He built the credit flow that charges brands for AI features through a shared credit service. Credits are held before a job starts, charged when it finishes and released if it fails, and idempotency keys prevent double charges.",
     "He is based in New Delhi, India. For questions about relocation or remote work, email him at dy0572@gmail.com.",
@@ -23,7 +23,7 @@
     "AI agents are part of his everyday engineering. He gives them well-scoped tasks, packages repetitive work as reusable agent skills, and uses vibe coding for quick prototypes, while anything headed for production still goes through tests and code review.",
     "RAG is part of his AI toolkit: search indexed documents using embeddings, pass the relevant passages to the language model, and check the answer against the source text.",
     "He integrates large language models into enterprise workflows, from the Node.js services that call the model to the React screens where people use the results. His AI work also includes RAG, AI photo classification and the AI visibility dashboard.",
-    "He is leading the move of Image Protection from a monolith to a standalone Node.js service: deciding which data each service owns, how other teams call its APIs and how records stay in sync during the transition.",
+    "He migrated AI Visibility and Image Protection from a monolith to separate microservices: deciding which data each service owns, how other teams call its APIs and how records stay in sync during the transition.",
     "On the frontend he works with React.js, Next.js, JavaScript, Redux Toolkit and RTK Query, plus HTML, CSS and SEO. Recent examples are the AI visibility dashboard and a bulk update flow for many store locations.",
     "On the backend he builds Node.js and Express.js services with REST APIs and MongoDB, and has PHP experience from earlier roles. He designs data synchronization workflows and plans for failures so other services stay available.",
     "He leads a team of eight engineers and testers across frontend, backend and QA. He sets technical direction, reviews designs and code before they merge, mentors teammates and coordinates production releases.",
@@ -34,7 +34,7 @@
     "He holds a B.Tech in Information Technology from UPTU, Lucknow (2008–2012) and completed a Java certification at Ducat (2012–2013).",
     "Email him at dy0572@gmail.com, or use the Get in touch button at the top of the page.",
     "Availability, notice period and compensation are best discussed with him directly. Email him at dy0572@gmail.com.",
-    "He pairs 12+ years of full-stack delivery with team leadership: he leads eight engineers, is driving a monolith-to-microservices migration, and ships AI features end to end, from Node.js services to React interfaces."
+    "He pairs 12+ years of full-stack delivery with team leadership: he leads eight engineers, migrated AI Visibility and Image Protection from a monolith to separate microservices, and ships AI features end to end, from Node.js services to React interfaces."
   ],
   "portfolioChat": "The portfolio runs on GitHub Pages. Its hero chat uses a Cloudflare Worker and Llama 3.2 3B Instruct with a dedicated public profile. Local answers are available if the model is unavailable."
 }
